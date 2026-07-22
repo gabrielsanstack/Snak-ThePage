@@ -1,0 +1,456 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@200..800&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e9d9bb;
+  color: rgb(12, 9, 9);
+}
+
+button {
+  font-family: "Manrope", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+h3 {
+  font-size: 40px;
+}
+
+p {
+  font-family: "Manrope", sans-serif;
+  font-size: 13px;
+}
+
+.beneficios h3 {
+  font-size: 28px;
+}
+
+header {
+  background-color: #260d08;
+  display: flex;
+  align-items: center;
+  padding: 1px 80px;
+
+  nav a {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 21px;
+    padding: 1px;
+
+    text-decoration: none;
+    font-size: 20px;
+    color: #be9f7c;
+    font-weight: 500vh;
+  }
+}
+
+.logo {
+  flex: 1;
+  margin: 1px;
+  margin-top: 5ch;
+  cursor: pointer;
+}
+
+.menu {
+  flex: 2;
+  display: flex;
+  margin: 12px;
+  justify-content: center;
+  gap: 40px;
+}
+
+.botoes-header {
+  flex: 1;
+  display: flex;
+
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.btn-login,
+.btn-pedir {
+  padding: 7px 10px;
+  margin: 10px 3px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.btn-pedir {
+  background-color: #400a0a;
+  color: #ffffff;
+}
+
+.logo-banner {
+  width: 90px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Degradê */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.45) 35%,
+    rgba(0, 0, 0, 0) 70%
+  );
+}
+
+.texto-hero {
+  position: absolute;
+
+  top: 50%;
+  left: 8%;
+
+  transform: translateY(-50%);
+
+  color: white;
+}
+
+.texto-hero {
+  position: absolute;
+  z-index: 2;
+
+  color: white;
+
+  width: 90%;
+  max-width: 350px;
+
+  margin: 1px;
+  top: 259.09px;
+}
+
+.texto-hero h1 span {
+  color: #f2ac29;
+  text-shadow: 0 0 8px #f2ac29;
+}
+
+.texto-hero h1 {
+  font-size: 80px;
+  line-height: 0.9; /* diminui o espaço entre as linhas */
+}
+
+.texto-hero button {
+  background: #e6494d;
+  color: white;
+  font-size: 10x;
+  padding: 15px 35px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.sobre {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+
+  padding: 28px 29px;
+}
+
+.sobre::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("assets/logo\ rodape.png");
+  background-repeat: repeat;
+  background-size: 250px;
+
+  opacity: 0.09; /* 5% de opacidade */
+
+  z-index: 0;
+}
+
+.imagem-sobre {
+  width: 100%;
+}
+
+.imagem-sobre img {
+  width: 100%;
+  max-width: 500px; /* antes era 490px */
+}
+
+.conteudo-sobre {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.conteudo-sobre h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.conteudo-sobre p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.conteudo-sobre h2 span {
+  color: #ff2c2c;
+}
+
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  gap: 40px 50px;
+
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;
+
+  margin: 50px auto 0;
+}
+
+.beneficio {
+  display: flex;
+  display: grid;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.beneficio h3 {
+  font-size: 22px;
+  margin: 8px 0;
+
+  margin-bottom: 8px;
+}
+
+.beneficio p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.beneficios img {
+  width: 18px;
+}
+
+.beneficio p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.chamada-final {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f2ac29;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.chamada-final::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url(assets/burguer\ final.png);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: 1000px;
+
+  opacity: 0.3;
+  filter: grayscale(100%);
+}
+
+.chamada-final > * {
+  position: relative;
+  z-index: 1;
+}
+
+.texto-final {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+.texto-final h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.texto-final h1 {
+  color: #400a0a;
+  font-size: 220px;
+  line-height: 0.9;
+}
+
+.texto-final span {
+  color: #ff2c2c;
+}
+
+.texto-final h3 {
+  color: #000000;
+  margin-bottom: 3px;
+}
+
+.texto-final h4 {
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+}
+
+.botao-final {
+  background: #e6494d;
+  color: white;
+
+  text-decoration: none;
+
+  padding: 12px 15px;
+  margin: 12px;
+  border-radius: 30px;
+
+  display: inline;
+}
+
+.imagem-lanche {
+  position: absolute;
+
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -56%);
+
+  width: 140px;
+
+  z-index: 2;
+}
+
+.rodape {
+  position: relative;
+
+  background: #000;
+  color: white;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 50px;
+}
+
+.menu-rodape {
+  display: flex;
+  gap: 25px;
+}
+
+.menu-rodape a {
+  color: #270606;
+  text-decoration: none;
+}
+
+.logo-branco {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 70px;
+
+  filter: drop-shadow(0 0 8px white);
+}
+
+.botao-final {
+  font-family: "Manrope", sans-serif;
+}
+
+.menu-rodape a {
+  color: white;
+  text-decoration: none;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+    padding: 1px;
+  }
+
+  .menu {
+    font-size: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    position: relative;
+    width: 100%;
+
+    height: 70vh;
+
+    overflow: hidden;
+  }
+
+  .texto-hero {
+    width: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .texto-hero h1 {
+    font-size: 16px;
+  }
+
+  .sobre {
+    flex-direction: column;
+    padding: 50px 20px;
+  }
+
+  .beneficios {
+    grid-template-columns: 4fr;
+  }
+
+  .texto-final h1 {
+    font-size: 87px;
+  }
+
+  .imagem-lanche {
+    width: 140px;
+  }
+
+  .rodape {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .logo-branco {
+    position: static;
+    transform: none;
+  }
+}
